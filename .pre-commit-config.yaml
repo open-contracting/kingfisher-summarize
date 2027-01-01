@@ -3,12 +3,12 @@ ci:
   skip: [pip-compile]
 repos:
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.3
+    rev: 25bcf95026b96e2dd3c0aec3090c3d6ef6ca2e6c  # frozen: v0.17.3
     hooks:
       - id: ruff-check
       - id: ruff-format
   - repo: https://github.com/astral-sh/uv-pre-commit
-    rev: 0.12.23
+    rev: a1785f8e81fe9936d828bef574e6db07e8c8c374  # frozen: 0.12.23
     hooks:
       - id: pip-compile
         name: pip-compile requirements_base.in
@@ -27,7 +27,7 @@ repos:
         args: [docs/requirements.in, -o, docs/requirements.txt]
         files: ^(requirements_base\.txt|docs/requirements\.(in|txt))$
   - repo: https://github.com/sqlfluff/sqlfluff
-    rev: 4.4.0
+    rev: 0348222a3bcdb0226563f7349c5a39beb0641955  # frozen: 4.4.0
     hooks:
       - id: sqlfluff-lint
       - id: sqlfluff-fix
